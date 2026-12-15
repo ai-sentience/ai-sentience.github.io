@@ -4,7 +4,8 @@ url: https://ai-sentience.github.io
 id_pattern: "^aiss-[a-z0-9-]+-\\d{4}-[a-z0-9-]+$"
 
 preview:
-  provider: artifact
+  provider: cloudflare
+  project_name: ai-sentience
 
 zenodo:
   community: neuromatch
