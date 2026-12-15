@@ -1,17 +1,16 @@
 version: 1
 
-# The journal's look, applied to the website and to every paper's site and PDF.
-# A file path here starts at the journal repo root, as in brand/logo.svg.
-# https://scholar.nexus/oaktree-sapling/guide/branding
 site:
   options:
-    logo_text: AI Sentience Scholars
+    logo_text: neuromatch AISS
     logo_url: https://ai-sentience.github.io/
-    # logo: brand/logo.svg
-    # favicon: brand/logo.svg
-    # Where the logo links; a full https URL (a relative one resolves against the domain root).
-    # logo_url: https://example.org
+  nav:
+  - title: Gallery
+    url: https://ai-sentience.github.io
+  - title: AISS
+    url: https://neuromatch.io/ai-sentience-scholars/
+  parts:
+    primary_sidebar_footer: https://raw.githubusercontent.com/ai-sentience/ai-sentience.github.io/main/static/parts/sidebar-footer.md
 project:
   options:
-    # https://scholar.nexus/oaktree-sapling/guide/branding#pdf-logo
     logo: brand/logo.svg

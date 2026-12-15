@@ -1,27 +1,23 @@
-# Your journal's settings, read by every paper build.
-# https://scholar.nexus/oaktree-sapling/guide/journal-yml
-name: AI Sentience Scholars
-# url: https://example.org
+name: Neuromatch AI Sentience Scholars
+url: https://ai-sentience.github.io
 
-# https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-id_pattern: "^[a-z0-9]+-\\d{4}-[a-z0-9-]+$"
-
-# engine PDF template override
-# https://scholar.nexus/oaktree-sapling/guide/journal-yml#typst-template
-# typst_template: ./typst-template
+id_pattern: "^aiss-[a-z0-9-]+-\\d{4}-[a-z0-9-]+$"
 
 preview:
   provider: artifact
 
-# zenodo:
-#   community: your-zenodo-community
-#   description_blurb: >-
-#     Published in AI Sentience Scholars.
+zenodo:
+  community: neuromatch
+  description_blurb: >-
+    This extended abstract was created as part of the Neuromatch AI Sentience Scholars program.
 
-# editorial checks a paper must pass in CI. https://scholar.nexus/oaktree-sapling/guide/checks
 checks:
   - id: authors-exist
-  - id: authors-have-orcid
-  - id: authors-have-credit-roles
   - id: abstract-exists
+  - id: abstract-length
+    max: 300
   - id: keywords-defined
+  - id: valid-project-config
+  - id: valid-page-frontmatter
+  - id: math-renders
+  - id: reference-target-resolves

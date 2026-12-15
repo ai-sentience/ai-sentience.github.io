@@ -1,0 +1,9 @@
+version: 1
+
+project:
+  subject: Extended abstract
+  venue: Neuromatch AI Sentience Scholars 2026
+  license: CC-BY-4.0
+  open_access: true
+  funding: |
+    AI Sentience Scholars
