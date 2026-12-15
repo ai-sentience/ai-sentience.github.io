@@ -1,0 +1,196 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Inter:wght@400;500&display=swap");
+
+/* ── Colour scheme, Neuromatch blue ── */
+
+:root {
+  /* ── Accent tokens (blue) ──────────────────────────── */
+  --myst-color-primary: #464de6;
+  --myst-color-primary-hover: #1016a2;
+
+  --myst-color-accent-text: #080e88;
+
+  --myst-color-link: #1016a2;
+  --myst-color-link-hover: #5a60e9;
+  --myst-color-link-underline: #6b71ef;
+
+  --myst-color-active: #464de6;
+  --myst-color-active-bg: rgba(70, 77, 230, 0.15);
+  --myst-color-active-surface: #f4f4ff;
+
+  --myst-color-focus-ring: #464de6;
+  --myst-color-focus-outline: #c6c8ff;
+
+  --myst-color-accent-surface: #f4f4ff;
+  --myst-color-accent-surface-border: #c6c8ff;
+  --myst-color-accent-surface-text: #060a52;
+
+  /* ── Neutral tokens (grays) ──────────────────────────── */
+  --myst-color-bg: #ffffff;
+  --myst-color-bg-secondary: #f8f9fa;
+  --myst-color-surface: #f1f3f5;
+  --myst-color-surface-hover: #e9ecef;
+  --myst-color-text: #212529;
+  --myst-color-text-secondary: #495057;
+  --myst-color-text-tertiary: #6c757d;
+  --myst-color-border: #dee2e6;
+  --myst-color-border-strong: #ced4da;
+
+  /* ── Admonition tokens ───────────────────────────────── */
+  /* Info (teal/blue) */
+  --myst-color-info: #008cbf;
+  --myst-color-info-bg: rgba(0, 140, 191, 0.1);
+  --myst-color-info-text: #005f80;
+
+  /* Success (green) */
+  --myst-color-success: #2e7d32;
+  --myst-color-success-bg: rgba(46, 125, 50, 0.1);
+  --myst-color-success-text: #1b5e20;
+
+  /* Warning (amber) */
+  --myst-color-warning: #f9a825;
+  --myst-color-warning-bg: rgba(249, 168, 37, 0.15);
+  --myst-color-warning-text: #e65100;
+
+  /* Danger (coral/red) */
+  --myst-color-danger: #d32f2f;
+  --myst-color-danger-bg: rgba(255, 118, 118, 0.12);
+  --myst-color-danger-text: #b71c1c;
+
+  /* Orange */
+  --myst-color-orange: #e65100;
+  --myst-color-orange-bg: rgba(230, 81, 0, 0.1);
+  --myst-color-orange-text: #bf360c;
+
+  /* Blue (brand) */
+  --myst-color-blue: #464de6;
+  --myst-color-blue-bg: rgba(70, 77, 230, 0.1);
+  --myst-color-blue-text: #080e88;
+
+  /* Gray */
+  --myst-color-gray: #6c757d;
+  --myst-color-gray-bg: rgba(108, 117, 125, 0.1);
+  --myst-color-gray-text: #495057;
+}
+
+.dark {
+  /* ── Accent tokens (blue, inverted) ───────────────── */
+  /* Primary only fills buttons behind white text, so it stays dark. */
+  --myst-color-primary: #464de6;
+  --myst-color-primary-hover: #383fc8;
+  --myst-color-accent-text: #e7e8ff;
+
+  --myst-color-link: #6b71ef;
+  --myst-color-link-hover: #8b90fa;
+  --myst-color-link-underline: #5a60e9;
+
+  --myst-color-active: #6b71ef;
+  --myst-color-active-bg: rgba(107, 113, 239, 0.2);
+  --myst-color-active-surface: #060a52;
+
+  --myst-color-focus-ring: #6b71ef;
+  --myst-color-focus-outline: #1016a2;
+
+  --myst-color-accent-surface: #1a184050;
+  --myst-color-accent-surface-border: #080e88;
+  --myst-color-accent-surface-text: #e7e8ff;
+
+  /* ── Neutral tokens (dark) ────────────────────────────── */
+  --myst-color-bg: #121212;
+  --myst-color-bg-secondary: #1a1a2e;
+  --myst-color-surface: #191b4c;
+  --myst-color-surface-hover: #20246c;
+  --myst-color-text: #e9ecef;
+  --myst-color-text-secondary: #adb5bd;
+  --myst-color-text-tertiary: #868e96;
+  --myst-color-border: #495057;
+  --myst-color-border-strong: #6c757d;
+
+  /* ── Admonition tokens (dark) ────────────────────────── */
+  /* Info */
+  --myst-color-info: #4db8db;
+  --myst-color-info-bg: rgba(77, 184, 219, 0.15);
+  --myst-color-info-text: #4db8db;
+
+  /* Success */
+  --myst-color-success: #66bb6a;
+  --myst-color-success-bg: rgba(102, 187, 106, 0.15);
+  --myst-color-success-text: #81c784;
+
+  /* Warning */
+  --myst-color-warning: #ffca28;
+  --myst-color-warning-bg: rgba(255, 202, 40, 0.15);
+  --myst-color-warning-text: #ffd54f;
+
+  /* Danger */
+  --myst-color-danger: #ff7676;
+  --myst-color-danger-bg: rgba(255, 118, 118, 0.15);
+  --myst-color-danger-text: #ff8a80;
+
+  /* Orange */
+  --myst-color-orange: #ff9800;
+  --myst-color-orange-bg: rgba(255, 152, 0, 0.15);
+  --myst-color-orange-text: #ffb74d;
+
+  /* Blue */
+  --myst-color-blue: #6b71ef;
+  --myst-color-blue-bg: rgba(107, 113, 239, 0.15);
+  --myst-color-blue-text: #8b90fa;
+
+  /* Gray */
+  --myst-color-gray: #adb5bd;
+  --myst-color-gray-bg: rgba(173, 181, 189, 0.15);
+  --myst-color-gray-text: #ced4da;
+}
+
+/* ── Typography ─────────────────────────────────────────── */
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.myst-home-link {
+  font-family: "Rubik", sans-serif;
+}
+
+a.myst-home-link {
+  font-weight: 500;
+}
+
+/* ── Sidebar footer ─────────────────────────────────────── */
+
+.myst-primary-sidebar-footer {
+  font-size: 0.8rem;
+}
+
+/* ── Landing page (pages/index.md) ──────────────────────── */
+
+.landing-hero .myst-landing-split-img-image img {
+  object-fit: contain;
+  padding: 3rem;
+}
+/* Landing links go straight to their page, with no hover preview. */
+body:has(.landing-hero) .hover-card-content {
+  display: none;
+}
+/* Thumbnails come in any shape; crop them to one so the cards line up. */
+.landing-latest .myst-card img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top;
+}
+.landing-hero .myst-landing-split-img-content-wrapper {
+  padding-bottom: 2rem;
+}
+.landing-editions .myst-landing-centered-inner {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+.landing-latest .myst-landing-justified {
+  padding-top: 2rem;
+}

@@ -25,6 +25,7 @@ site:
   options:
     hide_toc: false
     hide_breadcrumbs: true
+    style: static/custom.css
   parts:
     footer: static/parts/footer.md
     primary_sidebar_footer: static/parts/sidebar-footer.md
