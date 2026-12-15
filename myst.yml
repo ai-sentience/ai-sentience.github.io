@@ -1,19 +1,30 @@
 version: 1
-
-# Your journal's website: a plain MyST project, yours to rewrite. The plugin URL and
-# `site.template` below, and `mystmd` in package.json, are pinned at bootstrap and bumped
-# by hand. https://scholar.nexus/oaktree-sapling/guide/pins
-
 extends:
   - ./brand/brand.yml
 
 project:
-  title: AI Sentience Scholars
+  id: ai-sentience-home
+  title: AI Sentience Scholars Gallery
+  description: A gallery of extended abstracts from the Neuromatch AI Sentience Scholars program
+  github: https://github.com/ai-sentience/ai-sentience.github.io
+  open_access: true
+  license:
+    content: CC-BY-4.0
   plugins:
-    # The `paper-cards` directive, at an engine tag.
     - https://raw.githubusercontent.com/Open-Scholar-Nexus/oaktree-sapling/f962bbca9ee308bf2fa3268ab643ff00e0ddf082/plugins/gallery.mjs
   toc:
-    - file: pages/index.md
+    - title: Home
+      file: pages/index.md
+    - title: How to submit
+      file: pages/submission-guidelines.md
+    - title: Writing your paper
+      file: pages/writing-your-paper.md
 
 site:
   template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%402.1.1/book-theme.zip
+  options:
+    hide_toc: false
+    hide_breadcrumbs: true
+  parts:
+    footer: static/parts/footer.md
+    primary_sidebar_footer: static/parts/sidebar-footer.md

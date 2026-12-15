@@ -1,10 +1,27 @@
-# AI Sentience Scholars
+---
+title: AI Sentience Scholars Gallery
+description: A gallery of extended abstracts from the Neuromatch AI Sentience Scholars program
+site:
+  hide_title_block: true
+  hide_toc: true
+  hide_outline: true
+---
 
-Welcome. Rewrite this paragraph: say what the journal publishes, who it is for, and how to submit. This page is yours: oak writes it once, when the journal is created, and never changes it.
++++ {"kind": "centered", "class": "landing-hero"}
 
-## Papers
+Neuromatch AI Sentience Scholars
+
+## AI Sentience Scholars Gallery
+
+Extended abstracts from Neuromatch's six-month mentored research program on empirically grounded questions about AI sentience, open to read and cite.
+
+{button}`How to submit <submission-guidelines.md>` [About the program](https://neuromatch.io/ai-sentience-scholars/)
+
++++ {"kind": "justified", "class": "landing-latest"}
+
+Papers
+
+## 2026 cohort
 
 :::{paper-cards}
 :::
-
-<!-- `paper-cards` lists every paper in registry/papers.yml, in file order. A page per edition: https://scholar.nexus/oaktree-sapling/reference/files#file-pages-index -->

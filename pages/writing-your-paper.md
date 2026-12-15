@@ -1,0 +1,39 @@
+---
+title: Writing your paper
+description: How a scholar writes and publishes an extended abstract
+---
+
+# Writing your paper
+
+Each extended abstract lives in its own GitHub repository in the [ai-sentience](https://github.com/ai-sentience) organisation. [oaktree-sapling](https://scholar.nexus/oaktree-sapling/) (oak), the engine behind this journal, builds it as a website and a PDF, checks it, and publishes it.
+
+## Your repository
+
+You can use oak's guide to [your paper repository](https://scholar.nexus/oaktree-sapling/start/paper) as a reference to fork the repository, preview the paper on your own machine, write it, and open a pull request.
+
+## What a paper needs
+
+| | Where |
+|---|---|
+| Title | `title` in `myst.yml` |
+| Authors | `authors` in `myst.yml` |
+| Abstract | `abstract:` in the frontmatter of `index.md`, at most 300 words |
+| Keywords | `keywords` in `myst.yml`, one list entry per keyword |
+| Acknowledgments | `acknowledgments:` in the frontmatter of `index.md` |
+| Data availability | a link to your code and data repository |
+| References | `bib.bib`, cited in the text as `[@key]` |
+| Thumbnail | `thumbnails/thumbnail.png`, the picture shown beside your paper in this gallery |
+
+List what each author did under their `roles`, using the [CRediT](https://credit.niso.org/) role names, such as `conceptualization` or `writing - original draft`. [MyST's author fields](https://mystmd.org/guide/frontmatter#frontmatter-authors) lists the accepted names.
+
+## Writing in MyST
+
+The paper is written in [MyST markdown](https://mystmd.org/guide). If you already have a draft in another format, an LLM can usually convert it, given this page and the MyST guide. Check the result, and disclose the use as [How to submit](submission-guidelines.md#use-of-large-language-models) asks.
+
+- [MyST guide](https://mystmd.org/guide): headings, figures, tables, equations and cross-references.
+- [Citations](https://mystmd.org/guide/citations): citing entries from `bib.bib`.
+- [Document parts](https://mystmd.org/guide/document-parts#parts-frontmatter): the abstract and acknowledgments in the frontmatter.
+
+## Publishing
+
+When the paper is ready, the editors publish it on Zenodo, which gives it a DOI, and list it in this gallery. [Publish a paper on Zenodo](https://scholar.nexus/oaktree-sapling/guide/publish) describes the steps.
