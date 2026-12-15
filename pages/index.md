@@ -7,7 +7,7 @@ site:
   hide_outline: true
 ---
 
-+++ {"kind": "centered", "class": "landing-hero"}
++++ {"kind": "split-image", "class": "landing-hero"}
 
 Neuromatch AI Sentience Scholars
 
