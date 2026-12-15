@@ -1,0 +1,19 @@
+version: 1
+
+# Your journal's website: a plain MyST project, yours to rewrite. The plugin URL and
+# `site.template` below, and `mystmd` in package.json, are pinned at bootstrap and bumped
+# by hand. https://scholar.nexus/oaktree-sapling/guide/pins
+
+extends:
+  - ./brand/brand.yml
+
+project:
+  title: AI Sentience Scholars
+  plugins:
+    # The `paper-cards` directive, at an engine tag.
+    - https://raw.githubusercontent.com/Open-Scholar-Nexus/oaktree-sapling/f962bbca9ee308bf2fa3268ab643ff00e0ddf082/plugins/gallery.mjs
+  toc:
+    - file: pages/index.md
+
+site:
+  template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%402.1.1/book-theme.zip
