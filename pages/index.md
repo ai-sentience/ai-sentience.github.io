@@ -7,13 +7,15 @@ site:
   hide_outline: true
 ---
 
-+++ {"kind": "centered", "class": "landing-hero"}
++++ {"kind": "split-image", "class": "landing-hero"}
 
 Neuromatch AI Sentience Scholars
 
 ## AI Sentience Scholars Gallery
 
 Extended abstracts from Neuromatch's six-month mentored research program on empirically grounded questions about AI sentience, open to read and cite.
+
+![The Neuromatch logo.](../brand/logo-watermark.svg)
 
 {button}`How to submit <submission-guidelines.md>` [About the program](https://neuromatch.io/ai-sentience-scholars/)
 
