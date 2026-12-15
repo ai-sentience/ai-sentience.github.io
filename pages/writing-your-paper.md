@@ -9,7 +9,7 @@ Each extended abstract lives in its own GitHub repository. [oaktree-sapling](htt
 
 ## Your repository
 
-1. Open the [paper template](https://github.com/ai-sentience/aiss-paper-template), click **Use this template** → **Create a new repository**, and create it under your own account.
+1. Open the [paper template](https://github.com/ai-sentience/aiss-paper-template), click **Use this template** → **Create a new repository**, and create it under your own account. In the new repository, open **Settings** → **Pages** and set **Source** to **GitHub Actions**, so each push to `main` publishes your paper's website.
 2. Write the paper there. Every push builds it and runs the journal's checks, and oak's guide to [your paper repository](https://scholar.nexus/oaktree-sapling/start/paper) shows how to preview it on your own machine.
 3. When it's ready, send your repository's link to the AISS team. An editor brings it into the [ai-sentience](https://github.com/ai-sentience) organisation and reviews it in a pull request.
 
