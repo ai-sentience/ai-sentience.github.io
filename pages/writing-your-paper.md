@@ -5,11 +5,13 @@ description: How a scholar writes and publishes an extended abstract
 
 # Writing your paper
 
-Each extended abstract lives in its own GitHub repository in the [ai-sentience](https://github.com/ai-sentience) organisation. [oaktree-sapling](https://scholar.nexus/oaktree-sapling/) (oak), the engine behind this journal, builds it as a website and a PDF, checks it, and publishes it.
+Each extended abstract lives in its own GitHub repository. [oaktree-sapling](https://scholar.nexus/oaktree-sapling/) (oak), the engine behind this journal, builds it as a website and a PDF, checks it, and publishes it.
 
 ## Your repository
 
-You can use oak's guide to [your paper repository](https://scholar.nexus/oaktree-sapling/start/paper) as a reference to fork the repository, preview the paper on your own machine, write it, and open a pull request.
+1. Open the [paper template](https://github.com/ai-sentience/aiss-paper-template), click **Use this template** → **Create a new repository**, and create it under your own account.
+2. Write the paper there. Every push builds it and runs the journal's checks, and oak's guide to [your paper repository](https://scholar.nexus/oaktree-sapling/start/paper) shows how to preview it on your own machine.
+3. When it's ready, send your repository's link to the AISS team. An editor brings it into the [ai-sentience](https://github.com/ai-sentience) organisation and reviews it in a pull request.
 
 ## What a paper needs
 
