@@ -5,7 +5,7 @@ description: The format of an AI Sentience Scholars extended abstract
 
 # How to submit
 
-Each scholar submits an extended abstract, in a format close to the [CCN extended abstract](https://cogcompneuro.github.io/docs/2026/Extended%20Abstracts/Submission%20guidelines/). Start from the [paper template](https://github.com/ai-sentience/aiss-paper-template); [Writing your paper](writing-your-paper.md) explains how to write it and send it for review.
+Each scholar submits an extended abstract. Start from the [paper template](https://github.com/ai-sentience/aiss-paper-template), then read [Writing your paper](writing-your-paper.md).
 
 ## Format
 
