@@ -5,7 +5,7 @@ site:
     logo_text: neuromatch AISS
     logo: brand/logo.svg
     logo_dark: brand/logo-white.svg
-    favicon: brand/logo.svg
+    favicon: brand/favicon.ico
     logo_url: https://ai-sentience.github.io/
     style: brand/custom.css
   nav:
