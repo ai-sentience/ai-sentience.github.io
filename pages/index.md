@@ -17,7 +17,7 @@ Extended abstracts from Neuromatch's six-month mentored research program on empi
 
 ![The Neuromatch logo.](../brand/logo-watermark.svg)
 
-{button}`How to submit <submission-guidelines.md>` [About the program](https://neuromatch.io/ai-sentience-scholars/)
+{button}`How to submit <submission-guidelines.md>` {button}`About the program <https://neuromatch.io/ai-sentience-scholars/>`
 
 +++ {"kind": "justified", "class": "landing-latest"}
 
