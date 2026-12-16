@@ -17,6 +17,10 @@ authors:
     github: fwkoch
     affiliations:
       - Curvenote
+  - name: Paolo Marzolo
+    github: pollomarzo
+    affiliations:
+      - Neuromatch
 version: 0.0.1
 license: MIT
 tags:
