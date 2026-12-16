@@ -1,7 +1,7 @@
 jtex: v1
 kind: typst
-title: LaPreprint Typst Template
-description: Easily create beautiful preprints in Typst
+title: AISS extended abstract
+description: Extended abstracts for Neuromatch AI Sentience Scholars, adapted from LaPreprint
 template: template.typ
 files:
   - lapreprint.typ
