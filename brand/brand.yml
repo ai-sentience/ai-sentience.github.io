@@ -17,4 +17,4 @@ site:
     primary_sidebar_footer: https://raw.githubusercontent.com/ai-sentience/ai-sentience.github.io/main/static/parts/sidebar-footer.md
 project:
   options:
-    logo: brand/logo-watermark.svg
+    logo: brand/logo.svg

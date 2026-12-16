@@ -7,3 +7,6 @@ project:
   open_access: true
   funding: |
     AI Sentience Scholars
+  options:
+    kind: Extended abstract
+    theme: rgb("#45429C")

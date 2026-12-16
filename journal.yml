@@ -22,3 +22,5 @@ checks:
   - id: valid-page-frontmatter
   - id: math-renders
   - id: reference-target-resolves
+
+typst_template: ./typst-template
